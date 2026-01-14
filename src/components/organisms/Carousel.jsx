@@ -3,8 +3,7 @@ import styles from "./carousel.module.css";
 
 const Carousel = () =>{
 
-    return
-    (
+    return (
         <>
         <div className={styles.Carousel}>
             <Card image=""  name="Ingrid" category="Fundador"  rrss1="Faceboock" rrss2="Twit" rrss3="Instagram"/>

@@ -1,11 +1,11 @@
 import './App.css'
-import Card from "./components/atomic/card";
+import Carousel from "./components/organisms/Carousel";
 
 function App() {
 
   return (
     <>
-     
+     <Carousel />
     </>
   )
 }
